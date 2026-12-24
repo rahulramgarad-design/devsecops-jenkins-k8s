@@ -1,7 +1,7 @@
 pipeline {
   agent any
   tools { 
-        maven 'Maven_3_9_16'  
+        maven 'maven_3_9_16'  
     }
    stages{
     stage('CompileandRunSonarAnalysis') {
